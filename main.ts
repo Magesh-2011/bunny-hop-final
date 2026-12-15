@@ -2,6 +2,12 @@ namespace SpriteKind {
     export const Obstacle = SpriteKind.create()
 }
 sprites.onOverlap(SpriteKind.Player, SpriteKind.Obstacle, function (sprite, otherSprite) {
+    if (info.score() > high_score) {
+        high_score = info.score()
+        blockSettings.writeNumber("high score", info.score())
+    }
+    game.showLongText("score: " + info.score(), DialogLayout.Center)
+    game.showLongText("high score: " + high_score, DialogLayout.Center)
     game.setGameOverEffect(false, effects.melt)
     game.gameOver(false)
 })
@@ -1087,6 +1093,7 @@ let bunnyFrames: Image[] = []
 let birdFrames: Image[] = []
 let clouds: Image[] = []
 let cloud: Sprite = null
+let high_score = 0
 let bird: Sprite = null
 let gravity = 0
 let bunny: Sprite = null
@@ -1254,14 +1261,11 @@ bird = sprites.create(img`
 bird.setPosition(160, 20)
 bird.setVelocity(-120, 0)
 setupFrames()
-if (true) {
-	
+if (blockSettings.exists("high score")) {
+    high_score = blockSettings.readNumber("high score")
+} else {
+    high_score = 0
 }
-game.onUpdate(function () {
-    if (bird.x < 0) {
-        bird.setPosition(randint(160, 240), randint(20, 60))
-    }
-})
 game.onUpdate(function () {
     if (bunny.bottom > 105) {
         bunny.bottom = 105
@@ -1273,6 +1277,11 @@ game.onUpdate(function () {
         50,
         true
         )
+    }
+})
+game.onUpdate(function () {
+    if (bird.x < 0) {
+        bird.setPosition(randint(160, 240), randint(20, 60))
     }
 })
 game.onUpdateInterval(2000, function () {
