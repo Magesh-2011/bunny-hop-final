@@ -1254,6 +1254,9 @@ bird = sprites.create(img`
 bird.setPosition(160, 20)
 bird.setVelocity(-120, 0)
 setupFrames()
+if (true) {
+	
+}
 game.onUpdate(function () {
     if (bird.x < 0) {
         bird.setPosition(randint(160, 240), randint(20, 60))
