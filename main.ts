@@ -1230,7 +1230,7 @@ bunny = sprites.create(img`
     . . . . . . . . . . . . . . . . 
     . . . . . . . . . . . . . . . . 
     `, SpriteKind.Player)
-gravity = 210
+gravity = 220
 bunny.ay = gravity
 bunny.x = 20
 bird = sprites.create(img`
