@@ -42,7 +42,7 @@ controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
     }
 })
 sprites.onDestroyed(SpriteKind.Obstacle, function (sprite) {
-    info.changeScoreBy(10000)
+    info.changeScoreBy(1)
 })
 function createCloud () {
     cloud = sprites.createProjectileFromSide(clouds[randint(0, clouds.length - 1)], -30, 0)
@@ -897,60 +897,60 @@ function setupFrames () {
         . . . . . . . . 
         . . . . . . . . 
         . . . . . . . . 
-        . . . . b . . . 
-        . . . . b . . . 
-        . . . b b . . . 
-        . . . b b . . . 
+        . . . . 6 . . . 
+        . . . . 6 . . . 
+        . . . 6 6 . . . 
+        . . . 6 6 . . . 
         `,
     img`
         . . . . . . . . 
         . . . . . . . . 
         . . . . . . . . 
         . . . . . . . . 
-        . . . b . . . . 
-        . . . b . . . . 
-        . . . b b . b . 
-        . . . b b . b . 
+        . . . 6 . . . . 
+        . . . 6 . . . . 
+        . . . 6 6 . 6 . 
+        . . . 6 6 . 6 . 
         `,
     img`
         . . . . . . . . 
         . . . . . . . . 
-        b . . . . . . . 
-        b . . b . . . . 
-        b . . b b . . . 
-        b . b b b . . . 
-        b . b b b . b . 
-        b b b b b . b . 
-        `,
-    img`
-        . . . . . . . . 
-        . . . . . . . . 
-        . . . . . . . . 
-        . . . . . . . b 
-        . . . b . . . b 
-        . . . b . . . b 
-        . . . b b . b b 
-        . . . b b . b b 
-        `,
-    img`
-        . . . . . . . . 
-        . . . . . . . . 
-        . . . b . . . . 
-        . . . b . . . . 
-        . . b b . . . . 
-        . . b b b . . . 
-        . . b b b . . . 
-        . . b b b . . . 
+        6 . . . . . . . 
+        6 . . 6 . . . . 
+        6 . . 6 6 . . . 
+        6 . 6 6 6 . . . 
+        6 . 6 6 6 . 6 . 
+        6 6 6 6 6 . 6 . 
         `,
     img`
         . . . . . . . . 
         . . . . . . . . 
         . . . . . . . . 
-        . b . . . . . . 
-        . b . . . . . . 
-        . b b . . . b . 
-        . b b . . . b . 
-        . b b . . . b . 
+        . . . . . . . 6 
+        . . . 6 . . . 6 
+        . . . 6 . . . 6 
+        . . . 6 6 . 6 6 
+        . . . 6 6 . 6 6 
+        `,
+    img`
+        . . . . . . . . 
+        . . . . . . . . 
+        . . . 6 . . . . 
+        . . . 6 . . . . 
+        . . 6 6 . . . . 
+        . . 6 6 6 . . . 
+        . . 6 6 6 . . . 
+        . . 6 6 6 . . . 
+        `,
+    img`
+        . . . . . . . . 
+        . . . . . . . . 
+        . . . . . . . . 
+        . 6 . . . . . . 
+        . 6 . . . . . . 
+        . 6 6 . . . 6 . 
+        . 6 6 . . . 6 . 
+        . 6 6 . . . 6 . 
         `
     ]
     clouds = [
