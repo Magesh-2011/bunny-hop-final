@@ -1305,6 +1305,7 @@ if (blockSettings.exists("high score")) {
     high_score = blockSettings.readNumber("high score")
 } else {
     high_score = 0
+    game.reset()
 }
 game.onUpdate(function () {
     if (bunny.bottom > 105) {
