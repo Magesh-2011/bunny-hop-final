@@ -3,6 +3,25 @@ namespace myImages {
 
     helpers._registerFactory("image", function(name: string) {
         switch(helpers.stringTrim(name)) {
+            case "image2":
+            case "myImage":return img`
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . . . . . . . . . . 
+. . . . . . . d e e e . . . . . 
+. . . . . . d d e f e . . . . . 
+. . . . . . e e e e 3 . . . . . 
+. . . . . . e e e e e . . . . . 
+. . . . . . e e e . . . . . . . 
+. . . . . . e e e e d . . . . . 
+. . . . e e e e e e d . . . . . 
+. . . e e e e e e . . . . . . . 
+. . d e e . e e e . . . . . . . 
+. d d d . . e . e . . . . . . . 
+. . . . . . e . e . . . . . . . 
+. . . . . . d . d . . . . . . . 
+`;
             case "image1":
             case "single tree":return img`
 ............................................
@@ -69,25 +88,6 @@ namespace myImages {
 ......eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee....
 ......eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee....
 ......eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee....
-`;
-            case "image2":
-            case "myImage":return img`
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . . . . . . . . . . 
-. . . . . . . d f f e . . . . . 
-. . . . . . d d f e f . . . . . 
-. . . . . . e e f e 3 . . . . . 
-. . . . . . e e f f f . . . . . 
-. . . . . . e e e . . . . . . . 
-. . . . . . e e e e d . . . . . 
-. . . . e e e e e e d . . . . . 
-. . . e e e e e e . . . . . . . 
-. . d e e . e e e . . . . . . . 
-. d d d . . e . e . . . . . . . 
-. . . . . . e . e . . . . . . . 
-. . . . . . d . d . . . . . . . 
 `;
         }
         return null;
